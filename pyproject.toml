@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "discovery-distance"
+version = "1.0.0"
+description = "Code for 'Discovery Distance: Imitation Training Moves Models Away from Ideas Absent from Their Data'"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4", "numpy", "pandas", "scipy", "matplotlib"]
+
+[project.optional-dependencies]
+qwen = ["transformers>=4.56,<5", "accelerate", "safetensors", "huggingface-hub"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["discovery_distance*"]
